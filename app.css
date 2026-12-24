@@ -88,7 +88,9 @@
 
 .hm-gs{display:flex;gap:4px;background:rgba(0,0,0,.05);border-radius:12px;padding:3px}.hm-gs button{border:0;background:transparent;border-radius:9px;padding:6px 10px;font:inherit;font-size:13px;font-weight:700;color:inherit;opacity:.65;cursor:pointer;white-space:nowrap}.hm-gs button.on{background:var(--card,#fff);opacity:1;box-shadow:0 1px 4px rgba(0,0,0,.12)}
 
-.hm-zoom{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line,rgba(0,0,0,.12))}
+.hm-zoom{margin-bottom:18px;padding-bottom:14px;border-bottom:1px dashed var(--line,rgba(0,0,0,.12))}
 html.hm-big,html.hm-big body{height:auto;overflow-y:auto}.hm-big .app{height:auto;min-height:100%}.hm-big .board{flex:none;overflow-y:visible;align-items:start}.hm-big .col{min-height:0}.hm-big .tasks{flex:none;overflow:visible}
 .cele.show .card{pointer-events:auto;cursor:pointer}
 .period.p-wake{--pc:var(--p-wake)}.period.p-school{--pc:var(--p-school)}.period.p-noon{--pc:var(--p-noon)}.period.p-asr{--pc:var(--p-asr)}.period.p-bed{--pc:var(--p-bed)}.period.p-any{--pc:var(--p-any)}
+
+/* تمرير الصفحة كاملة على كل الأجهزة (التلفزيون والريموت) */html.hm-big body{overflow-y:visible}@media(min-width:641px){.hm-big .board{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));grid-auto-columns:auto;overflow-x:visible;scroll-snap-type:none}}@media(min-width:761px){html.hm-big.hm-modal .app{display:none}.hm-big .modal{position:relative;inset:auto;min-height:100vh;align-items:flex-start;overflow:visible}.hm-big .sheet{max-height:none;overflow:visible}.hm-big .sheet-b{overflow:visible;flex:none}.hm-big .sheet-h{position:sticky;top:0;z-index:3;background:var(--surface);border-radius:22px 22px 0 0}.hm-big .sheet-f{position:sticky;bottom:0;z-index:3;background:var(--surface);border-radius:0 0 22px 22px}}
